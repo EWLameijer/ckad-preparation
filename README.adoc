@@ -1,0 +1,21 @@
+= CKAD preparations - materials and tips
+:toc:
+
+== Books and courses
+=== Books 
+==== Books specialized for CKAD
+
+- https://www.bol.com/nl/nl/p/certified-kubernetes-application-developer-study-guide-ebook/9300000179953552/[Certified Kubernetes Application Developer (CKAD) Study Guide - Benjamin Muschko] Seems to be good book, often updated. Note that you have to do more work to get exercises to work compared to Mumshad.
+
+==== Books that provide more background knowledge
+- https://cgi.percipio.com/books/9c426d42-d5a0-49e3-be13-bbefe31507ea[The Kubernetes Book - Nigel Poulton & Pushkar Joglekar] Has good explanations. May not be worth the money for CKAD, but can definitely be handy if you want to apply Kubernetes in practice.
+- https://cgi.percipio.com/books/57651e8f-d9fa-49df-94bd-ad58c557893c[Kubernetes for Developers - William Denniss] Starts more basic than Poulton, handy if your Docker also needs a bit of an update.
+
+=== Video courses
+
+- https://www.udemy.com/course/certified-kubernetes-application-developer/[Mumshad's CKAD course] Kind of the golden standard according to LLMs. Advantage: many practical exercises via KodeKloud. Note: is usually for about 15 euros, if you see a higher price listed, contact me!
+- A Cloud Guru courses - are now via Pluralsight, not sure how practical it is via CGI.
+
+== Practice material
+
+- https://github.com/tariqm/CKAD-2026/tree/main[CKAD exercises Joris found]
