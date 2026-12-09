@@ -6,6 +6,7 @@
 ==== Books specialized for CKAD
 
 - https://www.bol.com/nl/nl/p/certified-kubernetes-application-developer-study-guide-ebook/9300000179953552/[Certified Kubernetes Application Developer (CKAD) Study Guide - Benjamin Muschko] Seems to be good book, often updated. Note that you have to do more work to get exercises to work compared to Mumshad.
+- https://cgi.percipio.com/books/8c4521ee-6bf4-4af9-8049-478c37fe4619[Certified Kubernetes Application Developer (CKAD) Exam Success Guide - Sethumadhavan Kishore] - beware that is book is oldish (2023 - as Kubernetes is continuously changing, you want a resource that has been updated this year), and I (EW) got stuck on the HELM chapter. I guess some people may like it, but for books I still think Muschko is better, even if only due to it having been updated more recently.
 
 ==== Books that provide more background knowledge
 - https://cgi.percipio.com/books/9c426d42-d5a0-49e3-be13-bbefe31507ea[The Kubernetes Book - Nigel Poulton & Pushkar Joglekar] Has good explanations. May not be worth the money for CKAD, but can definitely be handy if you want to apply Kubernetes in practice.
