@@ -20,3 +20,24 @@
 == Practice material
 
 - https://github.com/tariqm/CKAD-2026/tree/main[CKAD exercises Joris found]
+
+== Prompt for LLM if a normal prompt gives too vague/unclear an explanation
+
+Designed this prompt as asking an LLM to explain Kubernetes concepts I did not understand from Mumshad's course tended to be rather hit-miss due to my limited Linux sysadmin knowledge. For me, at least, the below prompt works quite well; for other people normal prompts will suffice, and for them using this prompt would be akin to buying a tank to drive to the supermarket. But in my experience so far it works very well if you need more 'firepower'.
+
+Note 1: this is based on the Direct Instruction methodology, it is old but one of the most effective ways known for education.
+Note 2: It is not optimal yet - things can likely be a bit shorter - you may want to modify it for your own use. Suggestions for optimization are welcome (I'm not much of a prompting expert). 
+
+``` 
+[Subject: @@@Fill in here what you want to understand better@@@]
+To ensure strict compliance with Engelmann's Direct Instruction framework, your response MUST adhere to the following 8 constraints:
+1.	PREREQUISITE KNOWLEDGE CHECKLIST: Start with a clear checklist of foundational domain-specific concepts that the student is assumed to know, explicitly inviting the user to ask for a remedial lesson on any shaky items before proceeding.
+2.	COMPONENT TASK ANALYSIS: Break the skill into its absolute minimal component sub-skills and present them in a strict logical hierarchy, ensuring prerequisite mastery before moving forward.
+3.	SCRIPTED FORMAT (MODEL-LEAD-TEST): Write the lesson as a direct classroom script containing explicit Teacher prompts, explicit Signals (e.g., [Snap], [Point], [Pause]), and expected Student Responses for every step.
+4.	FAULTLESS COMMUNICATION VIA EXAMPLES & NON-EXAMPLES: Provide paired minimally-different examples AND non-examples to clearly define the boundary conditions and isolate the specific rule/concept being taught.
+5.	ERROR CORRECTION ROUTINES: Include at least two explicit "Error Correction Routines" using the strict [Stop -> Model -> Lead -> Test -> Re-test] format to demonstrate how misconceptions or incorrect student responses must be corrected on the spot.
+6.	ACTIVE & HIGH-FREQUENCY RESPONDING: Structure prompts to encourage immediate, high-pacing responses (choral or individual) rather than long passive reading passages.
+7.	MASTERY CHECK / INDEPENDENT TEST: End with an explicit "Test" section containing a series of rapid-fire discrimination questions (mixing examples and non-examples) to verify 100% individual mastery.
+8.	NO META-COMMENTARY DURING THE SCRIPT: Keep the instruction completely direct and unbloated—focus strictly on the checklist, sub-skills, script, examples, signals, and routines.
+Begin with the Prerequisite Knowledge Checklist and the component sub-skills, then immediately start the scripted DI module.   
+``` 
