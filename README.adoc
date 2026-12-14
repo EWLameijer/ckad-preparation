@@ -16,10 +16,21 @@
 
 - https://www.udemy.com/course/certified-kubernetes-application-developer/[Mumshad's CKAD course] Kind of the golden standard according to LLMs. Advantage: many practical exercises via KodeKloud. Note: is usually for about 15 euros, if you see a higher price listed, contact me!
 - A Cloud Guru courses - are now via Pluralsight, not sure how practical it is via CGI.
+- https://www.youtube.com/watch?v=X48VuDVv0do[Techworld with Nana: Kubernetes Tutorial for Beginners in 4h] More about Kubernetes, not specifically for CKAD, but perhaps nice for beginners (link courtesy of Arend)
 
 == Practice material
 
 - https://github.com/tariqm/CKAD-2026/tree/main[CKAD exercises Joris found]
+
+== Practice environments 
+
+* https://docs.k3s.io/installation[K3s] Patrick knows about this
+* Google Kubernetes Engine - recommended by William Denniss, but can be expensive if you aren't very savvy with Google Cloud (so if you're me, for example)
+* https://minikube.sigs.k8s.io/docs/start/?arch=%2Fwindows%2Fx86-64%2Fstable%2F.exe+download[Minikube] - can also work
+* https://kind.sigs.k8s.io/[Kind] is also mentioned by Denniss
+* https://k3d.io/stable/[K3d] Rohit and his team are using this, have shared a manual in Teams on 20261210
+* Muschko also uses Vagrant and Virtualbox, (according to him) easy to bootstrap and dispose on command.
+
 
 == Prompt for LLM if a normal prompt gives too vague/unclear an explanation
 
